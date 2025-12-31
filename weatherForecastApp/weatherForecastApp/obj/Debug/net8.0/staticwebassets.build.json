@@ -1,0 +1,11 @@
+{
+  "Version": 1,
+  "Hash": "cl++fIexl/MrMAywi0bW9CPE77djRX/99Y3b6Qa1yeQ=",
+  "Source": "weatherForecastApp",
+  "BasePath": "_content/weatherForecastApp",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": []
+}
